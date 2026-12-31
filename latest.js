@@ -1,1 +1,1 @@
-window.GATHERING_PLACE = {"url":"https://converted-stream-shipment-descriptions.trycloudflare.com","updated_at":"2026-11-28T14:07:06Z"};
+window.GATHERING_PLACE = {"url":"https://kerry-model-bids-conf.trycloudflare.com","updated_at":"2026-12-31T08:59:31Z"};
